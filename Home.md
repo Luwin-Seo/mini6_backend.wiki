@@ -17,6 +17,7 @@ Welcome to the mini6_backend wiki!
 # commitRules(camelCase는 사랑이자 생활입니다)
 
 * 커밋 제목 으로 메세지의 맨 윗줄을 쓰고 공백줄을 하나 두고 그 밑에 커밋 내용을 작성합니다.
+* 커밋 제목은 아래의 코드를 따릅니다 ex) add : springSecurityDependency 추가
 * add : New class, interface, dependency
 * feat : 기능 추가, 미구현 기능들을 구현중일때
 * tempSave : 현재 작업중이지만 작업진행사항을 저장하고자 중간에 저장할 때
