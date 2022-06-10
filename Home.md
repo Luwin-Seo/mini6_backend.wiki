@@ -12,7 +12,7 @@ Welcome to the mini6_backend wiki!
 
 * 다른 사람의 영역에 손을 대야 할 상황이 생기면 반드시! 반드시 현재 작업중인 사람의 허락을 구해야 합니다.
 
-* 작업중인 부분을 마무리 짓고 메인으로 merge 할때는 우리 pulling request를 잘 사용해봅시다. 어차피 우리 다 몰라요. 처음부터 잘하는 사람이 어디있나요.
+* 작업중인 부분을 마무리 짓고 메인으로 merge 할때는 우리 pullingRequest를 잘 사용해봅시다. 어차피 우리 다 몰라요. 처음부터 잘하는 사람이 어디있나요.
 
 # commitRules(camelCase는 사랑이자 생활입니다)
 
